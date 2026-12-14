@@ -13,8 +13,11 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "dotenv": "^18.0.10",
     "express": "^5.2.1",
-    "mongoose": "^9.11.4"
+    "mongoose": "^9.11.4",
+    "react-router": "^8.5.4",
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
